@@ -1,1 +1,4 @@
-# About-Me
+- Hello, I am Cirelle!
+- Interests: Artificial Intelligence, Machine Learning, and UI/UX
+- Passion: Developing eye-catching, user-friendly websites
+- Career Goal: Becoming a Project Manager or IT Delivery Manager someday
